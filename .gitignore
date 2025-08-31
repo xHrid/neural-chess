@@ -1,0 +1,8 @@
+# .gitignore in the root folder
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
